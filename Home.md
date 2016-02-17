@@ -62,7 +62,7 @@ THEN: the TA or instructor fills in the numbers in the grade column, totals, and
 * Poss: Possible Points
 * Pts: Points Awarded (only filled in by TA or Instructor, NOT by moderator)
 
-| Item | +o?- | Poss | Pts | Summary | Comments  
+| Item | +o?-  | Poss | Pts | Summary | Comments  
 |------|-------|------|-----|-------------|-----------
 | SG1  |      |  20  |     | SimpleGui1 text, color | 
 | **Item** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
