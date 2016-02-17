@@ -4,19 +4,7 @@ Welcome to the W16-lab04 wiki!
 
 This example assumes that **cgaucho** is the github.com id of the student doing a pull request.
 
-Step 1: Create a Team for the student.
-
-Go to https://github.com/UCSB-CS56-W16 and click on "Create New Team"
-
-Create a team called **Student_cgaucho**
-
-This may seem weird, but the reason is that for repos belonging to Organizations (in contradistinction to repos belong to individuals), permissions can ONLY be set at the level of teams, not individuals.  So you can't give an individual permission to a repo under an organization--you can ONLY give permission to a team.    We want these repos to belong to the organization so we can make them private, and so that all instructional staff (instructor, TAs mods) automatically have read/write access by virtue of being "owners".
-
-This team should have write access.
-
-Step 2: Invite to the student to his/her team.
-
-Invite cgaucho to be a member of Student_cgaucho.
+Steps 1 and 2 are no longer necessary, because github updated their permission model for repos that belong to organizations.
 
 Step 3: Create a feedback repo for student.
 
@@ -24,9 +12,9 @@ Under the UCSB-CS56-W16 organization create a PRIVATE repo called cs56_w16_feedb
 
 It should have a README.md, but it need not have a gitignore or a license.
 
-Step 4: Add the student's team as a collaborator on the student's feedback repo.
+Step 4: Add the student as a collaborator on the student's feedback repo.
 
-Go to settings, collaborators, add team.
+Go to settings, collaborators, add the student by their github id.
 
 Step 5:  In the repo, create a file called lab04_feedback.md (which can be done directly in the github.com web interface by clicking the'+' after the repo name/--you do NOT need to clone, etc. unless you really really want to.)
 
@@ -40,7 +28,7 @@ THEN the moderator is ready to accept the pull request.  You can also comment on
 
 # Sample Rubric as Github Flavored Markdown Table
 
-Feedback goes into a PRIVATE repo on github.com under the UCSB-CS56-W16 organization, that is shared ONLY with that individual student.    We will need to set up teams for each student.    
+Feedback goes into a PRIVATE repo on github.com under the UCSB-CS56-W16 organization, that is shared ONLY with that individual student.        
 
 Normally we do that with scripts, but we might or might not end up doing that by hand this year if it ends up being easier--especially if we can divide up the work and have each of the moderators do that as they handle the feedback for each pull request.  It doesn't take long, and it only has to be done once per student per quarter.
 
@@ -106,7 +94,7 @@ Here's what it looks like when formated:
 | GP   |       |  30  |     | followed instructions   |
 
 
-Lab05 Rubric: don't forget to git checkout lab05branch before grading!
+Lab06 Rubric: don't forget to git checkout animbranch before grading!
 
 ```
 
