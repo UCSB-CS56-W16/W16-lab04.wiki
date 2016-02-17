@@ -120,7 +120,7 @@ Lab05 Rubric: don't forget to git checkout lab05branch before grading!
 * Pts: Points Awarded (only filled in by TA or Instructor, NOT by moderator)
 
 
-| Item | +o?- | Poss | Pts | Summary | Comments  
+| Item | +o?-  | Poss | Pts | Summary | Comments  
 |------|-------|------|-----|-------------|-----------
 | SG1  |      |  50  |     | in correct branch | 
 | **Item** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
