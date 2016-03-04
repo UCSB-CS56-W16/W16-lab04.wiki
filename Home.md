@@ -111,7 +111,7 @@ CS56 W16 Lab05 Rubric
 |------|-------|------|-----|-------------|-----------
 | a    |        |  20  |     | brief description of project 		| 
 | b    |        |  20  |     | current state of software   		|  
-| c    |        |  20  |     | user stories for features that COULD be added (at least 2)|
+| c    |        |  20  |     | does the software run?|
 | d    |        |  20  |     | current state of the README    		|
 | e    |        |  20  |     | current state of the build.xml file 	|
 | f    |        |  20  |     | current state of the current issues    	|
@@ -135,7 +135,7 @@ CS56 W16 Lab05 Rubric
 |------|-------|------|-----|-------------|-----------
 | a    |        |  20  |     | brief description of project 		| 
 | b    |        |  20  |     | current state of software   		|  
-| c    |        |  20  |     | user stories for features that COULD be added (at least 2)|
+| c    |        |  20  |     | does the software run?|
 | d    |        |  20  |     | current state of the README    		|
 | e    |        |  20  |     | current state of the build.xml file 	|
 | f    |        |  20  |     | current state of the current issues    	|
