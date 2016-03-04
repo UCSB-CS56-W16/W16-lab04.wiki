@@ -94,7 +94,58 @@ Here's what it looks like when formated:
 | GP   |       |  30  |     | followed instructions   |
 
 
-Lab06 Rubric: don't forget to git checkout animbranch before grading!
+## Lab05 Rubric
+```
+CS56 W16 Lab05 Rubric
+
+* + o - are indications from Moderator's review
+ * o is **ok**, met expectations (no deductions),
+ * - **below expectations** (deduction might be made by TA or instructor), 
+ * + means **exceeds expectations** 
+  * In rare cases, instructor or TA might award points to offset other deductions. No guarantee of this.
+ * ? is a flag used by moderators to raise a **question** for the TA to investigate further
+* Poss: Possible Points
+* Pts: Points Awarded (only filled in by TA or Instructor, NOT by moderator)
+
+| Item | +o?-  | Poss | Pts | Summary | Comments  
+|------|-------|------|-----|-------------|-----------
+| a    |        |  20  |     | brief description of project 		| 
+| b    |        |  20  |     | current state of software   		|  
+| c    |        |  20  |     | does the software run?   		|
+| d    |        |  20  |     | features that COULD be added (at least 2)|
+| e    |        |  20  |     | current state of the README    		|
+| f    |        |  20  |     | current state of the build.xml file 	|
+| g    |        |  20  |     | current state of the current issues    	|
+| h    |        |  20  |     | additional issues  			|  
+| i    |        | 100  |     | assessment of the code itself   		|
+| j    |        |  40  |     | how is the test coverage?   		|
+```
+
+* + o - are indications from Moderator's review
+ * o is **ok**, met expectations (no deductions),
+ * - **below expectations** (deduction might be made by TA or instructor), 
+ * + means **exceeds expectations** 
+  * In rare cases, instructor or TA might award points to offset other deductions. No guarantee of this.
+ * ? is a flag used by moderators to raise a **question** for the TA to investigate further
+* Poss: Possible Points
+* Pts: Points Awarded (only filled in by TA or Instructor, NOT by moderator)
+
+| Item | +o?-  | Poss | Pts | Summary | Comments  
+|------|-------|------|-----|-------------|-----------
+| a    |        |  20  |     | brief description of project 		| 
+| b    |        |  20  |     | current state of software   		|  
+| c    |        |  20  |     | does the software run?   		|
+| d    |        |  20  |     | features that COULD be added (at least 2)|
+| e    |        |  20  |     | current state of the README    		|
+| f    |        |  20  |     | current state of the build.xml file 	|
+| g    |        |  20  |     | current state of the current issues    	|
+| h    |        |  20  |     | additional issues  			|  
+| i    |        | 100  |     | assessment of the code itself   		|
+| j    |        |  40  |     | how is the test coverage?   		|
+
+
+
+## Lab06 Rubric: don't forget to git checkout animbranch before grading!
 
 ```
 
