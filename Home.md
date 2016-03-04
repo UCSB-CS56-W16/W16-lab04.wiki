@@ -111,15 +111,16 @@ CS56 W16 Lab05 Rubric
 |------|-------|------|-----|-------------|-----------
 | a    |        |  20  |     | brief description of project 		| 
 | b    |        |  20  |     | current state of software   		|  
-| c    |        |  20  |     | does the software run?   		|
-| d    |        |  20  |     | user stories for features that COULD be added (at least 2)|
-| e    |        |  20  |     | current state of the README    		|
-| f    |        |  20  |     | current state of the build.xml file 	|
-| g    |        |  20  |     | current state of the current issues    	|
-| h    |        |  20  |     | additional issues  			|  
-| i    |        | 100  |     | assessment of the code itself   		|
-| j    |        |  40  |     | how is the test coverage?   		|
+| c    |        |  20  |     | user stories for features that COULD be added (at least 2)|
+| d    |        |  20  |     | current state of the README    		|
+| e    |        |  20  |     | current state of the build.xml file 	|
+| f    |        |  20  |     | current state of the current issues    	|
+| g    |        |  20  |     | additional issues  			|  
+| h    |        | 100  |     | assessment of the code itself   		|
+| i    |        |  40  |     | how is the test coverage?   		|
 ```
+
+CS56 W16 Lab05 Rubric
 
 * + o - are indications from Moderator's review
  * o is **ok**, met expectations (no deductions),
@@ -134,14 +135,13 @@ CS56 W16 Lab05 Rubric
 |------|-------|------|-----|-------------|-----------
 | a    |        |  20  |     | brief description of project 		| 
 | b    |        |  20  |     | current state of software   		|  
-| c    |        |  20  |     | does the software run?   		|
-| d    |        |  20  |     | user stories for features that COULD be added (at least 2)|
-| e    |        |  20  |     | current state of the README    		|
-| f    |        |  20  |     | current state of the build.xml file 	|
-| g    |        |  20  |     | current state of the current issues    	|
-| h    |        |  20  |     | additional issues  			|  
-| i    |        | 100  |     | assessment of the code itself   		|
-| j    |        |  40  |     | how is the test coverage?   		|
+| c    |        |  20  |     | user stories for features that COULD be added (at least 2)|
+| d    |        |  20  |     | current state of the README    		|
+| e    |        |  20  |     | current state of the build.xml file 	|
+| f    |        |  20  |     | current state of the current issues    	|
+| g    |        |  20  |     | additional issues  			|  
+| h    |        | 100  |     | assessment of the code itself   		|
+| i    |        |  40  |     | how is the test coverage?   		|
 
 
 
