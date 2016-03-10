@@ -52,7 +52,7 @@ THEN: the TA or instructor fills in the numbers in the grade column, totals, and
 
 | Item | +o?-  | Poss | Pts | Summary | Comments  
 |------|-------|------|-----|-------------|-----------
-| SG1  |      |  20  |     | SimpleGui1 text, color | 
+| SG1  |       |  20  |     | SimpleGui1 text, color | 
 | SN1  |       |  40  |     | Snowman has head   |
 | C1   |       |  20  |     | correct package   |
 | C2   |       |  20  |     | extend GeneralPathWrapper, implement Shape    |
@@ -77,7 +77,7 @@ Here's what it looks like when formated:
 
 | Item | +o?-  | Poss | Pts | Summary | Comments  
 |------|-------|------|-----|-------------|-----------
-| SG1  |      |  20  |     | SimpleGui1 text, color | 
+| SG1  |       |  20  |     | SimpleGui1 text, color | 
 | SN1  |       |  40  |     | Snowman has head   |
 | C1   |       |  20  |     | correct package   |
 | C2   |       |  20  |     | extend GeneralPathWrapper, implement Shape    |
@@ -129,15 +129,15 @@ CS56 W16 Lab05 Rubric
 
 | Item | +o?-  | Poss | Pts | Summary | Comments  
 |------|-------|------|-----|-------------|-----------
-| a    |        |  20  |     | brief description of project 		| 
-| b    |        |  20  |     | current state of software   		|  
-| c    |        |  20  |     | does the software run?|
-| d    |        |  20  |     | current state of the README    		|
-| e    |        |  20  |     | current state of the build.xml file 	|
-| f    |        |  20  |     | current state of the current issues    	|
-| g    |        |  20  |     | additional issues  			|  
-| h    |        | 100  |     | assessment of the code itself   		|
-| i    |        |  40  |     | how is the test coverage?   		|
+| a    |       |  20  |     | brief description of project 		| 
+| b    |       |  20  |     | current state of software   		|  
+| c    |       |  20  |     | does the software run?|
+| d    |       |  20  |     | current state of the README    		|
+| e    |       |  20  |     | current state of the build.xml file 	|
+| f    |       |  20  |     | current state of the current issues    	|
+| g    |       |  20  |     | additional issues  			|  
+| h    |       | 100  |     | assessment of the code itself   		|
+| i    |       |  40  |     | how is the test coverage?   		|
 ```
 
 CS56 W16 Lab05 Rubric
@@ -153,15 +153,15 @@ CS56 W16 Lab05 Rubric
 
 | Item | +o?-  | Poss | Pts | Summary | Comments  
 |------|-------|------|-----|-------------|-----------
-| a    |        |  20  |     | brief description of project 		| 
-| b    |        |  20  |     | current state of software   		|  
-| c    |        |  20  |     | does the software run?|
-| d    |        |  20  |     | current state of the README    		|
-| e    |        |  20  |     | current state of the build.xml file 	|
-| f    |        |  20  |     | current state of the current issues    	|
-| g    |        |  20  |     | additional issues  			|  
-| h    |        | 100  |     | assessment of the code itself   		|
-| i    |        |  40  |     | how is the test coverage?   		|
+| a    |       |  20  |     | brief description of project 		| 
+| b    |       |  20  |     | current state of software   		|  
+| c    |       |  20  |     | does the software run?                    |
+| d    |       |  20  |     | current state of the README    		|
+| e    |       |  20  |     | current state of the build.xml file 	|
+| f    |       |  20  |     | current state of the current issues    	|
+| g    |       |  20  |     | additional issues  			|  
+| h    |       | 100  |     | assessment of the code itself   		|
+| i    |       |  40  |     | how is the test coverage?   		|
 
 
 
@@ -181,12 +181,9 @@ CS56 W16 Lab05 Rubric
 
 | Item | +o?-  | Poss | Pts | Summary | Comments  
 |------|-------|------|-----|-------------|-----------
-| SG1  |      |  50  |     | in correct branch | 
-| **Item** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
-| SN1  |       |  50  |     | animation works  |
-| **Item** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
-| C1   |       |  50  |     | coding style   |
-| **Extra Credit** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
+| SG1  |       |  50  |     | in correct branch | 
+| SN1  |       |  50  |     | animation works   |
+| C1   |       |  50  |     | coding style      |
 | GP   |       |  0-50 Extra Credit  |     | animation is AWESOME!   |
 
 ```
