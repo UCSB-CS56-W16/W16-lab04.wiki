@@ -53,16 +53,13 @@ THEN: the TA or instructor fills in the numbers in the grade column, totals, and
 | Item | +o?-  | Poss | Pts | Summary | Comments  
 |------|-------|------|-----|-------------|-----------
 | SG1  |      |  20  |     | SimpleGui1 text, color | 
-| **Item** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
 | SN1  |       |  40  |     | Snowman has head   |
-| **Item** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
 | C1   |       |  20  |     | correct package   |
 | C2   |       |  20  |     | extend GeneralPathWrapper, implement Shape    |
 | C3   |       |  50  |     | one class inherits from other    |
 | C4   |       |  40  |     | constructor inits wrapper GP object |
 | C5   |       |  40  |     | object looks reasonable    |
 | C6   |       |  40  |     | coding style good  |
-| **Item** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
 | GP   |       |  30  |     | followed instructions   |
 
 ```
@@ -81,9 +78,7 @@ Here's what it looks like when formated:
 | Item | +o?-  | Poss | Pts | Summary | Comments  
 |------|-------|------|-----|-------------|-----------
 | SG1  |      |  20  |     | SimpleGui1 text, color | 
-| **Item** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
 | SN1  |       |  40  |     | Snowman has head   |
-| **Item** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
 | C1   |       |  20  |     | correct package   |
 | C2   |       |  20  |     | extend GeneralPathWrapper, implement Shape    |
 | C3   |       |  50  |     | one class inherits from other    |
