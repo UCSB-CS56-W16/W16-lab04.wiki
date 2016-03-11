@@ -85,7 +85,6 @@ Here's what it looks like when formated:
 | C4   |       |  40  |     | constructor inits wrapper GP object |
 | C5   |       |  40  |     | object looks reasonable    |
 | C6   |       |  40  |     | coding style good  |
-| **Item** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
 | GP   |       |  30  |     | followed instructions   |
 
 ## Lab05 pull request
@@ -129,15 +128,16 @@ CS56 W16 Lab05 Rubric
 
 | Item | +o?-  | Poss | Pts | Summary | Comments  
 |------|-------|------|-----|-------------|-----------
-| a    |       |  20  |     | brief description of project 		| 
-| b    |       |  20  |     | current state of software   		|  
-| c    |       |  20  |     | does the software run?|
-| d    |       |  20  |     | current state of the README    		|
-| e    |       |  20  |     | current state of the build.xml file 	|
-| f    |       |  20  |     | current state of the current issues    	|
-| g    |       |  20  |     | additional issues  			|  
-| h    |       | 100  |     | assessment of the code itself   		|
-| i    |       |  40  |     | how is the test coverage?   		|
+| a    |    o    |  20  |     | brief description of project         | 
+| b    |    o     | 20   |     | User stories that describe what current software can do  |
+| c    |    o    |  20  |     | current state of software        |  
+| d    |    o    |  20  |     | does the software run?|
+| e    |   o     |  20  |     | current state of the README          |
+| f    |    o    |  20  |     | current state of the build.xml file  |
+| g    |    o    |  20  |     | current state of the current issues      |
+| h    |   o     |  20  |     | additional issues            |  
+| i    |    o    | 100  |     | assessment of the code itself        |
+| j    |    o    |  40  |     | how is the test coverage?        |
 ```
 
 CS56 W16 Lab05 Rubric
