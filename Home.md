@@ -128,16 +128,16 @@ CS56 W16 Lab05 Rubric
 
 | Item | +o?-  | Poss | Pts | Summary | Comments  
 |------|-------|------|-----|-------------|-----------
-| a    |    o    |  20  |     | brief description of project         | 
-| b    |    o     | 20   |     | User stories that describe what current software can do  |
-| c    |    o    |  20  |     | current state of software        |  
-| d    |    o    |  20  |     | does the software run?|
-| e    |   o     |  20  |     | current state of the README          |
-| f    |    o    |  20  |     | current state of the build.xml file  |
-| g    |    o    |  20  |     | current state of the current issues      |
-| h    |   o     |  20  |     | additional issues            |  
-| i    |    o    | 100  |     | assessment of the code itself        |
-| j    |    o    |  40  |     | how is the test coverage?        |
+| a    |       |  20  |     | brief description of project         | 
+| b    |       | 20   |     | User stories that describe what current software can do  |
+| c    |       |  20  |     | does software run?        |  
+| d    |       |  20  |     | at least 2 user stories |
+| e    |       |  20  |     | current state of the README          |
+| f    |       |  20  |     | current state of the build.xml file  |
+| g    |       |  20  |     | assessment of the current issues      |
+| h    |       |  20  |     | additional issues            |  
+| i    |       | 100  |     | assessment of the code itself        |
+| j    |       |  40  |     | how is the test coverage?        |
 ```
 
 CS56 W16 Lab05 Rubric
@@ -153,16 +153,16 @@ CS56 W16 Lab05 Rubric
 
 | Item | +o?-  | Poss | Pts | Summary | Comments  
 |------|-------|------|-----|-------------|-----------
-| a    |    o    |  20  |     | brief description of project         | 
-| b    |    o     | 20   |     | User stories that describe what current software can do  |
-| c    |    o    |  20  |     | current state of software        |  
-| d    |    o    |  20  |     | does the software run?|
-| e    |   o     |  20  |     | current state of the README          |
-| f    |    o    |  20  |     | current state of the build.xml file  |
-| g    |    o    |  20  |     | current state of the current issues      |
-| h    |   o     |  20  |     | additional issues            |  
-| i    |    o    | 100  |     | assessment of the code itself        |
-| j    |    o    |  40  |     | how is the test coverage?        |
+| a    |       |  20  |     | brief description of project         | 
+| b    |       | 20   |     | User stories that describe what current software can do  |
+| c    |       |  20  |     | does software run?        |  
+| d    |       |  20  |     | at least 2 user stories |
+| e    |       |  20  |     | current state of the README          |
+| f    |       |  20  |     | current state of the build.xml file  |
+| g    |       |  20  |     | assessment of the current issues      |
+| h    |       |  20  |     | additional issues            |  
+| i    |       | 100  |     | assessment of the code itself        |
+| j    |       |  40  |     | how is the test coverage?        |
 
 
 ## Lab06 Rubric: don't forget to git checkout animbranch before grading!
